@@ -4,15 +4,6 @@
 
 </div>
 
-## Connect with me. 🤝
-
-<p>
-  <a href="https://www.linkedin.com/in/chiranjeet-das-1342b327a"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/rdas63573-gif"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="mailto:rdas63573@gmail.com"><img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://rdx-find.vercel.app"><img src="https://img.shields.io/badge/LIVE%20DEMO-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" /></a>
-</p>
-
 ## About Me. 😊
 
 - 🎓 BCA Student at **Srinath University**
@@ -89,16 +80,37 @@ A Python console app with balance check, deposit, withdrawal and PIN verificatio
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rdas63573-gif&theme=tokyonight" alt="Profile Details" />
 
-<br/>
-
-<img src="https://ghchart.rshah.org/8B5CF6/rdas63573-gif" alt="Contribution Calendar" width="85%" />
-
 </div>
 
 ## Contribution Snake. 🐍
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/rdas63573-gif/rdas63573-gif/output/snake.svg" alt="Snake animation" />
+</div>
+
+## Contact. 📫
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&pause=1200&color=8B5CF6&center=true&vCenter=true&width=700&lines=Let%27s+build+something+together;rdas63573%40gmail.com;Open+to+internships+%26+entry-level+roles" alt="Contact typing animation" />
+
+<br/><br/>
+
+<table>
+  <tr>
+    <td align="center"><a href="mailto:rdas63573@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="56" alt="Email" /></a></td>
+    <td align="center"><a href="https://www.linkedin.com/in/chiranjeet-das-1342b327a"><img src="https://skillicons.dev/icons?i=linkedin" width="56" alt="LinkedIn" /></a></td>
+    <td align="center"><a href="https://github.com/rdas63573-gif"><img src="https://skillicons.dev/icons?i=github" width="56" alt="GitHub" /></a></td>
+    <td align="center"><a href="https://rdx-find.vercel.app"><img src="https://skillicons.dev/icons?i=vercel" width="56" alt="RDX_FIND live demo" /></a></td>
+  </tr>
+  <tr>
+    <td align="center">Email</td>
+    <td align="center">LinkedIn</td>
+    <td align="center">GitHub</td>
+    <td align="center">Live Demo</td>
+  </tr>
+</table>
+
 </div>
 
 <div align="center">

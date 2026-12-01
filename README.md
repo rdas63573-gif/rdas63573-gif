@@ -1,28 +1,30 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Chiranjeet%20Das&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Aspiring%20Full%20Stack%20Web%20Developer&descAlignY=58&descSize=18" alt="Chiranjeet Das header" />
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=4D8DFF&center=true&vCenter=true&width=600&lines=React+%26+Python+Developer;Aspiring+Full+Stack+Developer;Open+to+Internship+Opportunities" alt="Typing animation" />
-</a>
-
-📍 Jamshedpur, Jharkhand, India · BCA Student at Srinath University
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=230&section=header&text=CHIRANJEET%20DAS&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Web%20Developer%20%7C%20React%20%7C%20Python%20%7C%20Django&descAlignY=58&descSize=18" alt="Chiranjeet Das banner" />
 
 </div>
 
----
+## Connect with me. 🤝
 
-## 👋 About Me
+<p>
+  <a href="https://www.linkedin.com/in/chiranjeet-das-1342b327a"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/rdas63573-gif"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:rdas63573@gmail.com"><img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://rdx-find.vercel.app"><img src="https://img.shields.io/badge/LIVE%20DEMO-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+</p>
 
-I build modern, responsive and user-focused web applications using clean code and thoughtful design. I'm currently open to **internship and entry-level software / web development roles**.
+## About Me. 😊
 
-## 🌱 Currently Learning
+- 🎓 BCA Student at **Srinath University**
+- 📍 Based in Jamshedpur, Jharkhand, India
+- ⚛️ Front End Web Developer: React, Vite, JavaScript
+- 🐍 Python Developer and aspiring **Full Stack Developer**
+- 🌱 Currently learning **Django, SQL and REST APIs**
+- 🤝 Looking to collaborate on projects with HTML, CSS, JavaScript and React
+- 💼 Open to **internship and entry-level** software / web development roles
+- 📫 How to reach me: [rdas63573@gmail.com](mailto:rdas63573@gmail.com)
 
-- ⚙️ Backend development with **Django** and **REST APIs**
-- 🗄️ **SQL** and database design
-- 🔗 Connecting a React frontend to my own backend (full stack)
-
-## 🛠️ Tech Stack
+## Tech Stack. 🛠️
 
 <div align="center">
 
@@ -36,7 +38,7 @@ I build modern, responsive and user-focused web applications using clean code an
 
 </div>
 
-## 🚀 Projects
+## Projects. 🚀
 
 ### 🎬 RDX_FIND (2026)
 A movie search web app built with React, Vite and the TMDB REST API.
@@ -72,45 +74,31 @@ A Python console app with balance check, deposit, withdrawal and PIN verificatio
 
 💻 [Source Code](https://github.com/rdas63573-gif) <!-- TODO: replace with the exact ATM project repo link -->
 
-## 📊 GitHub Stats
+## Stats. 📊
 
 <div align="center">
 
-<img height="170" src="https://github-stats-extended.vercel.app/api?username=rdas63573-gif&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+<img src="https://streak-stats.demolab.com?user=rdas63573-gif&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
-<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=rdas63573-gif&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<br/>
+
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=rdas63573-gif&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=rdas63573-gif&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+
+<br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rdas63573-gif&theme=tokyonight" alt="Profile Details" />
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rdas63573-gif&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
 
 </div>
 
-## 🐍 Contribution Snake
+## Contribution Snake. 🐍
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/rdas63573-gif/rdas63573-gif/output/snake.svg" alt="Snake animation" />
-</div>
-
-## 📫 Contact
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&pause=1200&color=8B5CF6&center=true&vCenter=true&width=700&lines=Let%27s+build+something+together;rdas63573%40gmail.com;Open+to+internships+%26+entry-level+roles" alt="Contact typing animation" />
-
-<br/><br/>
-
-<table>
-  <tr>
-    <td align="center"><a href="mailto:rdas63573@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="56" alt="Email" /></a></td>
-    <td align="center"><a href="https://www.linkedin.com/in/chiranjeet-das-1342b327a"><img src="https://skillicons.dev/icons?i=linkedin" width="56" alt="LinkedIn" /></a></td>
-    <td align="center"><a href="https://github.com/rdas63573-gif"><img src="https://skillicons.dev/icons?i=github" width="56" alt="GitHub" /></a></td>
-    <td align="center"><a href="https://rdx-find.vercel.app"><img src="https://skillicons.dev/icons?i=vercel" width="56" alt="RDX_FIND live demo" /></a></td>
-  </tr>
-  <tr>
-    <td align="center">Email</td>
-    <td align="center">LinkedIn</td>
-    <td align="center">GitHub</td>
-    <td align="center">Live Demo</td>
-  </tr>
-</table>
-
 </div>
 
 <div align="center">

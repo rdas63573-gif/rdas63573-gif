@@ -91,7 +91,7 @@ A Python console app with balance check, deposit, withdrawal and PIN verificatio
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rdas63573-gif&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
+<img src="https://ghchart.rshah.org/8B5CF6/rdas63573-gif" alt="Contribution Calendar" width="85%" />
 
 </div>
 

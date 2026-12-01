@@ -1,215 +1,268 @@
-&#x20;\<!-- ================= ANIMATED HEADER ================= -->
+<!-- ================================================= -->
+<!--                 ANIMATED HEADER                  -->
+<!-- ================================================= -->
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Chiranjeet%20Das&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=FULL%20STACK%20DEVELOPER%20IN%20PROGRESS&descAlignY=58&descSize=18](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&customColorList=12,20,24\&height=220\&section=header\&text=Chiranjeet%20Das\&fontSize=55\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=35\&desc=FULL%20STACK%20DEVELOPER%20IN%20PROGRESS\&descAlignY=58\&descSize=18)" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:7C3AED&height=230&section=header&text=Chiranjeet%20Das&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=ASPIRING%20FULL%20STACK%20DEVELOPER&descAlignY=58&descSize=18" width="100%" alt="Animated Header"/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=900&color=4D8DFF&center=true&vCenter=true&width=750&lines=Frontend+Developer;React+Developer;Python+Developer;Future+Full+Stack+Developer;Building+Something+Amazing+Every+Day](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=21\&pause=900\&color=4D8DFF\&center=true\&vCenter=true\&width=750\&lines=Frontend+Developer;React+Developer;Python+Developer;Future+Full+Stack+Developer;Building+Something+Amazing+Every+Day)" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=900&color=4D8DFF&center=true&vCenter=true&width=750&lines=Frontend+Developer;React+Developer;Python+Developer;Future+Full+Stack+Developer;Building+Modern+Web+Applications;Always+Learning+Something+New" alt="Typing Animation"/>
 
-\<br/>
+<br/><br/>
 
-\<img src="[https://komarev.com/ghpvc/?username=rdas63573-gif&label=PROFILE+VIEWS&color=4D8DFF&style=for-the-badge](https://komarev.com/ghpvc/?username=rdas63573-gif\&label=PROFILE+VIEWS\&color=4D8DFF\&style=for-the-badge)"/>
-\<img src="[https://img.shields.io/github/followers/rdas63573-gif?label=FOLLOWERS&style=for-the-badge&color=8B5CF6](https://img.shields.io/github/followers/rdas63573-gif?label=FOLLOWERS\&style=for-the-badge\&color=8B5CF6)"/>
+<img src="https://komarev.com/ghpvc/?username=rdas63573-gif&label=PROFILE+VIEWS&color=2563EB&style=for-the-badge" alt="Profile Views"/>
+<img src="https://img.shields.io/github/followers/rdas63573-gif?label=FOLLOWERS&style=for-the-badge&color=7C3AED" alt="Followers"/>
 
-\<br/>\<br/>
+<br/><br/>
 
 📍 Jamshedpur, Jharkhand, India
 
 🎓 BCA Student | Srinath University
 
-💼 Open to Internship & Entry-Level Opportunities
+💼 Open to Internships & Entry-Level Opportunities
 
-\</div>
+</div>
 
 ---
 
+<!-- ABOUT ME -->
+
 ## 👨‍💻 About Me
 
-Hey! I'm **Chiranjeet Das**, an aspiring Full Stack Web Developer who loves building modern websites and applications.
+Hello! I'm **Chiranjeet Das**, an aspiring Full Stack Web Developer passionate about creating modern, responsive and user-friendly web applications.
 
-- 💻 Passionate about web development.
-- ⚛️ Exploring React and modern frontend development.
-- 🐍 Learning Python and Django.
+I enjoy learning new technologies, solving programming problems and transforming ideas into real-world applications.
+
+- 💻 Interested in Full Stack Web Development.
+- ⚛️ Exploring React and modern frontend technologies.
+- 🐍 Learning Python and Django development.
 - 🔌 Interested in REST APIs and backend development.
-- 🚀 Building practical projects.
+- 🚀 Building practical development projects.
 - 🎯 Working towards becoming a professional Full Stack Developer.
 
 > "Great things are built one line of code at a time."
 
 ---
 
+<!-- DEVELOPER DASHBOARD -->
+
 ## ⚡ Developer Dashboard
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-stats-extended.vercel.app/api?username=rdas63573-gif&show_icons=true&theme=tokyonight&hide_border=true](https://github-stats-extended.vercel.app/api?username=rdas63573-gif\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="170"/>
+<img src="https://github-stats-extended.vercel.app/api?username=rdas63573-gif&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub Stats"/>
 
-\<img src="[https://github-stats-extended.vercel.app/api/top-langs/?username=rdas63573-gif&layout=compact&theme=tokyonight&hide_border=true](https://github-stats-extended.vercel.app/api/top-langs/?username=rdas63573-gif\&layout=compact\&theme=tokyonight\&hide_border=true)" height="170"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=rdas63573-gif&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top Languages"/>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img src="[https://streak-stats.demolab.com?user=rdas63573-gif&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=rdas63573-gif\&theme=tokyonight\&hide_border=true)" width="90%"/>
+<img src="https://streak-stats.demolab.com?user=rdas63573-gif&theme=tokyonight&hide_border=true" width="90%" alt="GitHub Streak"/>
 
-\</div>
+</div>
 
 ---
+
+<!-- GITHUB TROPHIES -->
 
 ## 🏆 GitHub Achievements
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-profile-trophy.vercel.app/?username=rdas63573-gif&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=2&column=4](https://github-profile-trophy.vercel.app/?username=rdas63573-gif\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=10\&row=2\&column=4)" width="100%"/>
+<img src="https://github-profile-trophy.vercel.app/?username=rdas63573-gif&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=2&column=4" width="100%" alt="GitHub Trophies"/>
 
-\</div>
+</div>
 
 ---
 
-## 🛠️ My Tech Arsenal
+<!-- TECH STACK -->
 
-### Languages
+## 🛠️ Tech Stack & Tools
 
-\<div align="center">
-\<img src="[https://skillicons.dev/icons?i=python,js,html,css](https://skillicons.dev/icons?i=python,js,html,css)" />
-\</div>
+### Programming Languages
 
-### Frontend
+<div align="center">
 
-\<div align="center">
-\<img src="[https://skillicons.dev/icons?i=html,css,js,react,vite,tailwind](https://skillicons.dev/icons?i=html,css,js,react,vite,tailwind)" />
-\</div>
+<img src="https://skillicons.dev/icons?i=python,js,html,css" alt="Programming Languages"/>
+
+</div>
+
+### Frontend Development
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,vite,tailwind" alt="Frontend Technologies"/>
+
+</div>
 
 ### Backend & Database
 
-\<div align="center">
-\<img src="[https://skillicons.dev/icons?i=python,django,mysql,postgres](https://skillicons.dev/icons?i=python,django,mysql,postgres)" />
-\</div>
+<div align="center">
 
-### Developer Tools
+<img src="https://skillicons.dev/icons?i=python,django,mysql,postgres" alt="Backend and Database"/>
 
-\<div align="center">
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,vercel,postman](https://skillicons.dev/icons?i=git,github,vscode,vercel,postman)" />
-\</div>
+</div>
+
+### Tools & Platforms
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,postman" alt="Developer Tools"/>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+![REST API](https://img.shields.io/badge/REST_APIs-2563EB?style=for-the-badge)
+![SQL](https://img.shields.io/badge/SQL-7C3AED?style=for-the-badge)
+
+</div>
 
 ---
 
-## 📚 Learning Roadmap & Task Tracker
+<!-- LEARNING ROADMAP -->
 
-My development journey and current learning goals.
+## 📚 Learning Roadmap
 
-### 🎯 Daily Coding Tracker
+| Technology | Learning Focus |
+|---|---|
+| HTML5 | Web Structure |
+| CSS3 | Responsive Design |
+| JavaScript | ES6+ and DOM |
+| React.js | Components and Hooks |
+| Python | OOP and Problem Solving |
+| Django | Backend Development |
+| SQL | Database Management |
+| REST APIs | API Integration |
+| Git & GitHub | Version Control |
 
-- [ ] Practice JavaScript concepts
-- [ ] Solve Python programming problems
-- [ ] Work on a development project
-- [ ] Learn something new about React
-- [ ] Review previous code
+---
 
-### 📅 Weekly Development Goals
+<!-- TASK TRACKER -->
 
-- [ ] Build one new feature.
+## 🎯 Daily Coding Task Tracker
+
+My daily development checklist.
+
+- [ ] Practice JavaScript for 30 minutes.
+- [ ] Solve Python programming problems.
+- [ ] Practice React concepts.
+- [ ] Work on a development project.
+- [ ] Learn one new technical concept.
+- [ ] Review and improve previous code.
+- [ ] Push completed work to GitHub.
+
+## 📅 Weekly Developer Goals
+
 - [ ] Complete one mini project.
+- [ ] Build one new project feature.
 - [ ] Practice Git and GitHub.
-- [ ] Learn one new backend concept.
-- [ ] Improve existing project code.
-- [ ] Push project updates to GitHub.
+- [ ] Learn a new backend concept.
+- [ ] Practice SQL queries.
+- [ ] Improve existing project UI.
+- [ ] Update project documentation.
 
-### 🚀 Full Stack Learning Roadmap
+## 🚀 Current Development Goals
 
-| Skill               | Status              |
-| ------------------- | ------------------- |
-| HTML5               | Learning / Practice |
-| CSS3                | Learning / Practice |
-| JavaScript          | Improving           |
-| React.js            | Learning            |
-| Python              | Learning / Practice |
-| Django              | Learning            |
-| SQL                 | Learning            |
-| REST APIs           | Learning            |
-| Git & GitHub        | Practicing          |
-| Full Stack Projects | In Progress         |
-
-### 🔥 Current Focus
-
-- [ ] Master JavaScript ES6+
-- [ ] Improve React Hooks.
+- [ ] Master JavaScript ES6+.
+- [ ] Improve React Hooks knowledge.
 - [ ] Learn Django REST Framework.
 - [ ] Practice PostgreSQL.
 - [ ] Build a complete Full Stack application.
-- [ ] Deploy projects professionally.
+- [ ] Deploy more projects.
+- [ ] Prepare for technical interviews.
 
 ---
+
+<!-- PROJECT SHOWCASE -->
 
 ## 🚀 Featured Projects
 
 ### 🎬 RDX_FIND — Movie Search Application
 
-**React.js | Vite | TMDB API**
+**Technologies:** React.js | Vite | TMDB REST API
 
-- Live movie search.
-- Debounced search functionality.
+A modern movie discovery application with:
+
+- Debounced live movie search.
 - Category-based browsing.
-- Movie details and cast information.
-- Pagination and trailer links.
+- Load more pagination.
+- Movie details modal.
+- Cast and director information.
+- Runtime and trailer links.
 
-🔗 [Live Demo](https://rdx-find.vercel.app)
+<div align="center">
+
+<a href="https://rdx-find.vercel.app">
+
+<img src="https://img.shields.io/badge/VIEW_LIVE_DEMO-2563EB?style=for-the-badge&logo=vercel&logoColor=white"/>
+
+</a>
+
+</div>
 
 ### 🏧 ATM Machine Simulation
 
-**Python**
+**Technologies:** Python
+
+Features:
 
 - Balance inquiry.
-- Deposit and withdrawal.
+- Cash deposit.
+- Cash withdrawal.
 - PIN verification.
 - Functions and lists.
 
 ### 🔢 Simple Counter App
 
-**HTML | CSS | JavaScript**
+**Technologies:** HTML5 | CSS3 | JavaScript
+
+Features:
 
 - Increase and decrease counter.
 - Reset functionality.
-- Negative value prevention.
+- Prevents negative values.
 - Instant UI updates.
+- Custom color theme.
 
-🔗 [GitHub Repository](https://github.com/rdas63573-gif/simple-counter-app)
+<div align="center">
+
+<a href="https://github.com/rdas63573-gif/simple-counter-app">
+
+<img src="https://img.shields.io/badge/VIEW_SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white"/>
+
+</a>
+
+</div>
 
 ---
+
+<!-- CONTRIBUTION GRAPH -->
 
 ## 📈 Contribution Activity
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=rdas63573-gif&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=rdas63573-gif\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rdas63573-gif&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Graph"/>
 
-\</div>
+</div>
 
 ---
+
+<!-- CONTRIBUTION SNAKE -->
 
 ## 🐍 Contribution Snake Animation
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://raw.githubusercontent.com/rdas63573-gif/rdas63573-gif/output/snake.svg](https://raw.githubusercontent.com/rdas63573-gif/rdas63573-gif/output/snake.svg)" width="100%" alt="Contribution Snake"/>
+<img src="https://raw.githubusercontent.com/rdas63573-gif/rdas63573-gif/output/snake.svg" width="100%" alt="Contribution Snake"/>
 
-\</div>
-
----
-
-## 📊 My Developer Goals
-
-\<div align="center">
-
-| Goal                                | Target      |
-| ----------------------------------- | ----------- |
-| Build React Projects                | Continuous  |
-| Learn Backend Development           | In Progress |
-| Master Full Stack Development       | Long Term   |
-| Build Professional Portfolio        | In Progress |
-| Get Software Development Internship | Career Goal |
-
-\</div>
+</div>
 
 ---
+
+<!-- EDUCATION -->
 
 ## 🎓 Education
 
@@ -222,57 +275,75 @@ Areas of Interest:
 - Software Development
 - Web Technologies
 - Database Management
-- Programming
+- Programming Fundamentals
 - Application Development
 
 ---
 
-## 💼 Career & Opportunities
+<!-- CAREER GOALS -->
 
-I'm interested in:
+## 💼 Career Interests
 
-- Frontend Developer Internships
-- React Developer Opportunities
-- Python Developer Opportunities
-- Junior Web Developer Roles
-- Full Stack Development Internships
+I'm interested in exploring opportunities in:
+
+- Frontend Development
+- React Development
+- Python Development
+- Backend Development
+- Full Stack Web Development
+
+**Career Goal:** To become a skilled Full Stack Developer by building real-world applications and gaining professional development experience.
 
 ---
+
+<!-- CONNECT -->
 
 ## 🤝 Let's Connect
 
-\<div align="center">
+I'm always interested in connecting with developers, learning new technologies and exploring internship opportunities.
 
-\<a href="mailto\:rdas63573\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
+<div align="center">
 
-\<a href="[https://www.linkedin.com/in/chiranjeet-das-1342b327a](https://www.linkedin.com/in/chiranjeet-das-1342b327a)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
+<a href="mailto:rdas63573@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
 
-\<a href="[https://github.com/rdas63573-gif](https://github.com/rdas63573-gif)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+<a href="https://www.linkedin.com/in/chiranjeet-das-1342b327a">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
 
-\<a href="[https://rdx-find.vercel.app](https://rdx-find.vercel.app)">
-\<img src="[https://img.shields.io/badge/Live_Project-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Live_Project-000000?style=for-the-badge\&logo=vercel\&logoColor=white)"/>
-\</a>
+<a href="https://github.com/rdas63573-gif">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
 
-\<br/>\<br/>
+<a href="https://rdx-find.vercel.app">
+<img src="https://img.shields.io/badge/RDX_FIND-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="RDX_FIND"/>
+</a>
 
-📧 [rdas63573@gmail.com](mailto\:rdas63573@gmail.com)
+<br/><br/>
 
-💼 Chiranjeet Das
+📧 **Email:** rdas63573@gmail.com
 
-\</div>
+💼 **LinkedIn:** Chiranjeet Das
+
+🐙 **GitHub:** rdas63573-gif
+
+</div>
 
 ---
 
-\<div align="center">
+<!-- ANIMATED FOOTER -->
+
+<div align="center">
 
 ### ⚡ Keep Building. Keep Learning. Keep Growing.
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=8B5CF6&center=true&vCenter=true&width=550&lines=Code+Today.;Build+Tomorrow.;Become+Better+Every+Day](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=18\&pause=1000\&color=8B5CF6\&center=true\&vCenter=true\&width=550\&lines=Code+Today.;Build+Tomorrow.;Become+Better+Every+Day)."/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Code+Today.;Build+Tomorrow.;Learn+Every+Day.;Never+Stop+Growing." alt="Animated Footer Text"/>
 
-\<br/>
+<br/><br/>
 
 *Building ideas into digital experiences.*
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&customColorList=12,20,24\&height=120\&section=footer)" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:7C3AED&height=130&section=footer" width="100%" alt="Animated Footer"/>
 
-\</div>
+</div>

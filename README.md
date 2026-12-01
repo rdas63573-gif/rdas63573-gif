@@ -38,14 +38,17 @@ A movie search web app built with React, Vite and the TMDB REST API. Debounced l
 **ATM Machine Simulation** (2025)
 A Python console app with balance check, deposit, withdrawal and PIN verification, built with lists and functions.
 
+
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=rdas63573-gif&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rdas63573-gif&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top languages" />
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=rdas63573-gif&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=rdas63573-gif&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
 </div>
+
 
 ## 🐍 Contribution Snake
 
